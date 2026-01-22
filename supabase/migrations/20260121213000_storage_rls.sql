@@ -1,0 +1,13 @@
+-- =============================================
+-- MIGRATION: STORAGE RLS POLICIES
+-- Date: 2026-01-21
+-- STATUS: NOT EXECUTED
+-- =============================================
+-- Storage RLS applied manually via Supabase Dashboard
+-- Active policy:
+--   storage_all_buckets_all_actions (authenticated, ALL)
+--
+-- This file is for DOCUMENTATION ONLY
+-- DO NOT RUN
+-- DO NOT DROP OR MODIFY storage.objects POLICIES
+
